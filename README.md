@@ -1,31 +1,36 @@
-📌 Présentation
-SecurePass est une application web permettant de générer des mots de passe forts et personnalisés directement dans le navigateur, sans aucune installation.
-Projet réalisé en autodidacte dans le cadre de ma montée en compétences en développement web front-end.
+# SecurePass
 
-✨ Fonctionnalités
+SecurePass est une application web qui génère des mots de passe forts et personnalisés directement dans le navigateur, sans installation.
 
-🎚️ Longueur personnalisable de 8 à 32 caractères
-☑️ Choix des types de caractères : majuscules, minuscules, chiffres, symboles
-💪 Indicateur de force du mot de passe en temps réel
-📋 Copie en un clic dans le presse-papiers
-💡 Conseils de sécurité intégrés
-📱 Interface responsive (mobile & desktop)
+**Essayer l'application : https://menagersolenn.fr/projets/generateur-mdp/**
 
+## Fonctionnalités
 
-🛠️ Technologies utilisées
-HTML5 -> Structure de la page, CSS3 -> Mise en forme, JavaScript (Vanilla) -> Logique de génération, DOM, événements  Bootstrap, Icônes Google Fonts (Raleway)Typographie
+- Longueur au choix, de 8 à 32 caractères
+- Types de caractères : majuscules, minuscules, chiffres, symboles
+- Indicateur de force du mot de passe
+- Copie en un clic dans le presse-papiers
+- Conseils de sécurité
+- Interface adaptée au téléphone et à l'ordinateur
 
-🚀 Utiliser l'application
+## Technologies
 
-👉 https://octopuulse.github.io/Generateur-mdp/
+- HTML5 : structure de la page
+- CSS3 : mise en forme
+- JavaScript : génération, DOM et événements
+- Bootstrap Icons et Google Fonts (Gabarito)
 
-Ou en local :
+## Utiliser en local
 
-bashgit clone https://github.com/OctoPuulse/Generateur-mdp.git
+```bash
+git clone https://github.com/s-menager/Generateur-mdp.git
+```
 
-Puis ouvrir index.html dans un navigateur.
+Ouvrir ensuite `index.html` dans un navigateur.
 
-👩‍💻 Auteure
-Solenn Ménager
-Candidate BTS SIO SLAM | Développement web front-end
-LinkedIn · GitHub
+## Auteure
+
+Solenn Ménager, à la recherche d'une alternance en BTS SIO option SLAM en Île-de-France.
+
+- [Portfolio](https://menagersolenn.fr)
+- [LinkedIn](https://www.linkedin.com/in/solennmenager/)
